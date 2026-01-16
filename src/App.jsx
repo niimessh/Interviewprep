@@ -8,6 +8,7 @@ import Dashboard from './Pages/Student/Dashboard';
 import TopicList from './Pages/aptitude/TopicList';
 import Test from './Pages/aptitude/Test';
 import Result from './Pages/aptitude/Result';
+import CodingTopics from './Pages/coding/CodingTopics';
 
 
 function App() {
@@ -33,7 +34,8 @@ function App() {
         <Route path="/aptitude/test" element={<Test />} />
         <Route path="/aptitude/result" element={<Result />} />
 
-        
+        {/* Coding Section */}
+        <Route path="/coding" element={<CodingTopics />} />
 
 
 

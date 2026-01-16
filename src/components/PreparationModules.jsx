@@ -12,7 +12,7 @@ const modules = [
     color: "bg-blue-600",
   },
   {
-    title: "Coding Practice",
+    title: "Coding",
     desc: "Solve DSA problems, algorithms, and competitive programming",
     progress: 68,
     color: "bg-emerald-600",
@@ -50,16 +50,25 @@ export default function PreparationModules() {
               />
             </div>
 
-            <button
-              onClick={() => {
-              if (m.title === "Aptitude") {
-              navigate("/aptitude");
-              }
-              }}
-            className={`${m.color} text-white w-full py-3 rounded-lg font-semibold`}
+          <button
+  onClick={() => {
+    const routes = {
+      aptitude: "/aptitude",
+      coding: "/coding",
+    };
+
+    const key = m.title?.trim().toLowerCase();
+    if (routes[key]) {
+      navigate(routes[key]);
+    }
+  }}
+  className={`${m.color} text-white w-full py-3 rounded-lg font-semibold`}
 >
-            Continue →
-            </button>
+  Continue →
+</button>
+
+
+
 
           </div>
         ))}
