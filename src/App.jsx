@@ -8,8 +8,6 @@ import Dashboard from './Pages/Student/Dashboard';
 import TopicList from './Pages/aptitude/TopicList';
 import Test from './Pages/aptitude/Test';
 import Result from './Pages/aptitude/Result';
-import CoreTest from './Pages/CoreSubjects/CoreTest';
-import CoreResult from './Pages/CoreSubjects/CoreResult';
 
 
 function App() {
@@ -35,11 +33,7 @@ function App() {
         <Route path="/aptitude/test" element={<Test />} />
         <Route path="/aptitude/result" element={<Result />} />
 
-        {/*coresubject*/}
-        <Route path="/core-subjects" element={<SubjectList />} />
-        <Route path="/core-test/:subjectId" element={<CoreTest />} />
-        <Route path="/core-result" element={<CoreResult />} />
-
+        
 
 
 
